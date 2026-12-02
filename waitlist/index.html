@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>4Ummah Waitlist</title>
+    <meta
+      name="description"
+      content="Join the 4Ummah early access waitlist for Muslim-friendly jobs, Muslim-built products and events."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #073454;
+        --text: #39516f;
+        --blue: #1687d9;
+        --blue-dark: #0f72bd;
+        --border: #dce5ec;
+        --muted: #64748b;
+        --bg: #f8fffc;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family:
+          Inter,
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          sans-serif;
+        background: var(--bg);
+        color: var(--navy);
+        -webkit-font-smoothing: antialiased;
+      }
+      header {
+        background: #fff;
+        border-bottom: 1px solid #e8eef4;
+      }
+      nav {
+        max-width: 72rem;
+        margin: 0 auto;
+        min-height: 4rem;
+        padding: 0 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-weight: 700;
+        color: var(--navy);
+        text-decoration: none;
+      }
+      .brand img {
+        height: 32px;
+        width: auto;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3rem;
+        padding: 0.75rem 1.5rem;
+        border: 0;
+        border-radius: 0.5rem;
+        background: var(--blue);
+        color: #fff;
+        font: inherit;
+        font-weight: 700;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .btn:hover {
+        background: var(--blue-dark);
+      }
+      .btn:disabled {
+        opacity: 0.6;
+        cursor: default;
+      }
+      .btn-sm {
+        min-height: 2.5rem;
+        padding: 0.5rem 1rem;
+        font-size: 0.875rem;
+      }
+      main {
+        max-width: 34rem;
+        margin: 0 auto;
+        padding: 2.5rem 1rem 3rem;
+      }
+      @media (min-width: 640px) {
+        main {
+          max-width: 34rem;
+        }
+      }
+      .hero {
+        text-align: center;
+        margin-bottom: 1.75rem;
+      }
+      .hero h1 {
+        font-size: clamp(1.75rem, 4vw, 2rem);
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        margin: 0 0 0.75rem;
+        line-height: 1.15;
+      }
+      .hero p {
+        color: var(--text);
+        line-height: 1.6;
+        margin: 0;
+      }
+      @media (min-width: 640px) {
+        main {
+          max-width: 34rem;
+        }
+        .wide {
+          max-width: 34rem;
+        }
+      }
+      .card {
+        background: #fff;
+        border: 1px solid #dceaf3;
+        border-radius: 0.75rem;
+        padding: 1.5rem;
+        box-shadow: 0 12px 40px rgba(7, 52, 84, 0.07);
+      }
+      .eyebrow {
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--blue);
+        margin: 0 0 0.25rem;
+      }
+      .card h2 {
+        font-size: 1.375rem;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+        margin: 0;
+        outline: none;
+      }
+      .card h3 {
+        font-size: 1.125rem;
+        margin: 0;
+      }
+      .lead {
+        color: var(--text);
+        font-size: 0.875rem;
+        line-height: 1.5rem;
+        margin: 0.75rem 0 0;
+      }
+      .note {
+        background: #eff6ff;
+        border-radius: 0.5rem;
+        padding: 0.75rem;
+      }
+      form {
+        display: grid;
+        gap: 0.9rem;
+        margin-top: 1rem;
+      }
+      .grid2 {
+        display: grid;
+        gap: 0.9rem;
+        align-items: start;
+      }
+      @media (min-width: 640px) {
+        .grid2 {
+          grid-template-columns: 1fr 1fr;
+        }
+        .span2 {
+          grid-column: span 2;
+        }
+      }
+      label.field {
+        display: grid;
+        gap: 0.375rem;
+        min-width: 0;
+      }
+      .lbl {
+        font-size: 0.875rem;
+        font-weight: 600;
+      }
+      .help {
+        font-size: 0.75rem;
+        line-height: 1.25rem;
+        color: var(--muted);
+      }
+      input[type='text'],
+      input[type='email'],
+      input[type='url'],
+      select {
+        width: 100%;
+        min-height: 3rem;
+        padding: 0 1rem;
+        font: inherit;
+        color: var(--navy);
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 0.5rem;
+        outline: none;
+      }
+      input:focus,
+      select:focus {
+        border-color: var(--blue);
+        box-shadow: 0 0 0 4px rgba(22, 135, 217, 0.1);
+      }
+      fieldset {
+        border: 0;
+        padding: 0;
+        margin: 0;
+      }
+      legend {
+        font-size: 0.875rem;
+        font-weight: 600;
+        padding: 0;
+      }
+      .chips {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+      }
+      .chips.wrap {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      @media (min-width: 640px) {
+        .chips.wrap {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+      .chip {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        min-height: 2.75rem;
+        padding: 0.5rem 0.75rem;
+        border: 1px solid var(--border);
+        border-radius: 0.5rem;
+        font-size: 0.875rem;
+        cursor: pointer;
+      }
+      .chip:has(input:checked) {
+        border-color: var(--blue);
+        background: #f0f8ff;
+      }
+      .consent {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+        font-size: 0.875rem;
+        line-height: 1.5rem;
+        color: var(--text);
+      }
+      .consent input {
+        margin-top: 0.3rem;
+      }
+      .linkbtn {
+        background: none;
+        border: 0;
+        font: inherit;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: var(--text);
+        text-decoration: underline;
+        cursor: pointer;
+        min-height: 2.75rem;
+      }
+      .status {
+        margin: 0.75rem 0 0;
+        font-size: 0.875rem;
+        color: #b42318;
+        min-height: 0;
+      }
+      .status:empty {
+        display: none;
+      }
+      .hp {
+        position: absolute;
+        left: -9999px;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+      }
+      .hidden {
+        display: none !important;
+      }
+      footer {
+        text-align: center;
+        color: var(--text);
+        font-size: 0.875rem;
+        padding: 0 1rem 2.5rem;
+        line-height: 1.8;
+      }
+      footer a {
+        color: var(--blue);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Waitlist navigation">
+        <a class="brand" href="https://4ummah.co">
+          <img src="../4ummah-symbol.svg" alt="" onerror="this.remove()" />
+          4Ummah
+        </a>
+        <a class="btn btn-sm" href="https://4ummah.co">Back to Home</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero">
+        <h1>Built for Ummah. By Ummah.</h1>
+        <p>
+          Discover jobs, products, and events for the global Muslim community. Join our early access
+          waitlist and be the first to know when we launch.
+        </p>
+      </div>
+
+      <section class="card" id="waitlist">
+        <p class="eyebrow hidden" id="eyebrow">Registration confirmed</p>
+        <h2 id="title" tabindex="-1">Join the 4Ummah Early Access Waitlist</h2>
+        <p class="lead hidden" id="thanks">
+          Thank you for joining the 4Ummah early access waitlist. We'll notify you by email when
+          4Ummah launches.
+        </p>
+        <p class="lead note hidden" id="prefsSaved">
+          Your job preferences are saved. They'll help us share relevant job opportunities when
+          4Ummah launches. 
+        </p>
+        <p class="lead note hidden" id="productSaved">
+          Your product details are saved. We'll be in touch about featuring your product when 4Ummah
+          launches.
+        </p>
+        <!-- Step 1: registration -->
+        <form id="signup" novalidate>
+          <div class="grid2">
+            <label class="field"
+              ><span class="lbl">Name *</span>
+              <input name="name" type="text" autocomplete="name" maxlength="150" required
+            /></label>
+            <label class="field"
+              ><span class="lbl">Email Address *</span>
+              <input name="email" type="email" autocomplete="email" maxlength="150" required
+            /></label>
+            <label class="field"
+              ><span class="lbl">Country *</span>
+              <input
+                name="country"
+                type="text"
+                autocomplete="country-name"
+                maxlength="150"
+                required
+            /></label>
+            <label class="field"
+              ><span class="lbl">LinkedIn Profile URL (Optional)</span>
+              <input
+                name="linkedIn"
+                type="url"
+                inputmode="url"
+                autocapitalize="none"
+                spellcheck="false"
+                maxlength="500"
+                aria-describedby="li-help"
+              />
+              <span class="help" id="li-help"
+                >Share your LinkedIn profile to help us understand your professional background and
+                connect you with relevant opportunities.</span
+              ></label
+            >
+            <label class="field span2"
+              ><span class="lbl">Which best describes you? *</span>
+              <select name="role" required>
+                <option value="" disabled selected>Select your role</option>
+                <option>Job Seeker</option>
+                <option>Founder / Co-founder</option>
+                <option>Recruiter / Organization</option>
+                <option>Working Professional</option>
+                <option>Other</option>
+              </select></label
+            >
+          </div>
+
+          <fieldset>
+            <legend>What are you interested in? *</legend>
+            <p class="help" style="margin: 0.25rem 0 0">Choose all that apply.</p>
+            <div class="chips">
+              <label class="chip"
+                ><input type="checkbox" name="interests" value="Jobs" /> Jobs</label
+              >
+              <label class="chip"
+                ><input type="checkbox" name="interests" value="Products" /> Products</label
+              >
+              <label class="chip"
+                ><input type="checkbox" name="interests" value="Events" /> Events</label
+              >
+            </div>
+          </fieldset>
+
+          <label class="consent"
+            ><input name="consent" type="checkbox" /> I'd like to receive relevant 4Ummah updates by
+            email. I can unsubscribe anytime.</label
+          >
+
+          <!-- Honeypot: bots fill this, humans never see it -->
+          <label class="hp" aria-hidden="true"
+            >Website <input name="website" type="text" tabindex="-1" autocomplete="off"
+          /></label>
+
+          <button class="btn" type="submit" id="signupBtn">Join the Waitlist</button>
+        </form>
+
+        <!-- Step 2: optional job preferences (only shown if "Jobs" picked) -->
+        <form id="prefs" class="hidden">
+          <div>
+            <h3>What kind of jobs interest you?</h3>
+            <p class="lead" style="margin-top: 0.25rem">
+              Your spot is saved. These preferences are optional. Choose all that apply.
+            </p>
+          </div>
+          <div id="prefGroups"></div>
+          <button class="btn" type="submit" id="prefsBtn">Save job preferences</button>
+          <button class="linkbtn" type="button" id="skip">Skip for now</button>
+        </form>
+
+        <!-- Step 3: optional product details (only shown if role is "Founder / Co-founder") -->
+        <form id="product" class="hidden">
+          <div>
+            <h3>Tell us about your product</h3>
+            <p class="lead" style="margin-top: 0.25rem">
+              Your spot is saved. This is optional, and it helps us feature Muslim-built products at
+              launch.
+            </p>
+          </div>
+          <label class="field"
+            ><span class="lbl">Product Name</span>
+            <input name="productName" type="text" maxlength="150"
+          /></label>
+          <label class="field"
+            ><span class="lbl">Product Website</span>
+            <input
+              name="productWebsite"
+              type="url"
+              inputmode="url"
+              autocapitalize="none"
+              spellcheck="false"
+              maxlength="500"
+              placeholder="https://"
+          /></label>
+          <button class="btn" type="submit" id="productBtn">Save product details</button>
+          <button class="linkbtn" type="button" id="skipProduct">Skip for now</button>
+        </form>
+
+        <p class="status" id="status" role="status"></p>
+      </section>
+    </main>
+
+    <footer>
+      4Ummah · Connecting our global community<br />
+      <a href="mailto:hello@4ummah.co">hello@4ummah.co</a>
+    </footer>
+
+    <script>
+      // ===== CONFIG =====
+      // Paste the Web App URL you get after deploying Code.gs (ends in /exec)
+      const ENDPOINT =
+        'https://script.google.com/macros/s/AKfycbwAFdXpYfh705zi19NvOS4eKbYP2wGn7eYz2DDSY63UjjV78MPVQseWPcq2P_wrzf34/exec'
+
+      const PREF_GROUPS = [
+        ['locations', 'Preferred Job Location', ['Onsite', 'Remote', 'Hybrid']],
+        [
+          'employmentTypes',
+          'Employment Type',
+          ['Full-time', 'Part-time', 'Internship', 'Freelance / Contract'],
+        ],
+        [
+          'industries',
+          'Preferred Industry',
+          [
+            'Technology / IT',
+            'Design / Creative',
+            'Marketing / Sales',
+            'Finance / Accounting',
+            'Education',
+            'Healthcare',
+            'Engineering',
+            'Operations / Administration',
+            'Customer Support',
+            'Hospitality / Travel',
+            'Other',
+          ],
+        ],
+      ]
+
+      const $ = (id) => document.getElementById(id)
+      const status = $('status')
+      let session = null // { userId, token } returned by the backend
+
+      // Build the job-preference checkboxes
+      $('prefGroups').innerHTML = PREF_GROUPS.map(
+        ([key, label, opts]) => `
+    <fieldset style="margin-bottom:1rem">
+      <legend>${label}</legend>
+      <div class="chips wrap">
+        ${opts.map((o) => `<label class="chip"><input type="checkbox" name="${key}" value="${o}" /><span>${o}</span></label>`).join('')}
+      </div>
+    </fieldset>`,
+      ).join('')
+
+      // UTM / source tracking, same as the original page
+      function tracking() {
+        const q = new URLSearchParams(location.search)
+        const keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']
+        const out = { source: (q.get('source') || q.get('utm_source') || 'website').slice(0, 200) }
+        keys.forEach((k) => (out[k] = (q.get(k) || '').slice(0, 200)))
+        return out
+      }
+
+      async function send(action, payload) {
+        // URLSearchParams body = "simple" request, so no CORS preflight (Apps Script can't answer preflights)
+        const res = await fetch(ENDPOINT, {
+          method: 'POST',
+          body: new URLSearchParams({ action, payload: JSON.stringify(payload) }),
+        })
+        const data = await res.json()
+        if (!data.ok) throw new Error(data.error || 'Save failed')
+        return data
+      }
+
+      // Steps: "signup" → optional "prefs" (picked Jobs) → optional "product" (Founder) → "done"
+      let queue = []
+      const saved = { prefs: false, product: false }
+
+      function showStep(step) {
+        $('signup').classList.toggle('hidden', step !== 'signup')
+        $('prefs').classList.toggle('hidden', step !== 'prefs')
+        $('product').classList.toggle('hidden', step !== 'product')
+        $('eyebrow').classList.toggle('hidden', step === 'signup')
+        $('thanks').classList.toggle('hidden', step === 'signup')
+        $('prefsSaved').classList.toggle('hidden', !(step === 'done' && saved.prefs))
+        $('productSaved').classList.toggle('hidden', !(step === 'done' && saved.product))
+        $('title').textContent =
+          step === 'signup' ? 'Join the 4Ummah Early Access Waitlist' : "You're on the waitlist!"
+        status.textContent = ''
+        $('title').focus()
+      }
+
+      function nextStep() {
+        showStep(queue.shift() || 'done')
+      }
+
+      $('signup').addEventListener('submit', async (e) => {
+        e.preventDefault()
+        const f = new FormData(e.currentTarget)
+        if (f.get('website')) return // bot
+        const interests = f.getAll('interests')
+        const data = {
+          name: String(f.get('name') || '').trim(),
+          email: String(f.get('email') || '')
+            .trim()
+            .toLowerCase(),
+          country: String(f.get('country') || '').trim(),
+          linkedIn: String(f.get('linkedIn') || '').trim(),
+          role: f.get('role') || '',
+          interests,
+          marketingConsent: f.get('consent') === 'on',
+          ...tracking(),
+        }
+        if (!data.name || !data.country)
+          return (status.textContent = 'Please add your name and country.')
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email))
+          return (status.textContent = 'Please enter a valid email address.')
+        if (!data.role) return (status.textContent = 'Please select your role.')
+        if (!interests.length) return (status.textContent = 'Choose at least one interest.')
+
+        const btn = $('signupBtn')
+        btn.disabled = true
+        btn.textContent = 'Saving your spot...'
+        status.textContent = ''
+        try {
+          session = await send('register', data)
+          queue = []
+          if (interests.includes('Jobs')) queue.push('prefs')
+          if (data.role === 'Founder / Co-founder') queue.push('product')
+          nextStep()
+        } catch (err) {
+          status.textContent =
+            err.message === 'Failed to fetch'
+              ? "We couldn't confirm your registration. Please retry or contact hello@4ummah.co."
+              : err.message
+        } finally {
+          btn.disabled = false
+          btn.textContent = 'Join the Waitlist'
+        }
+      })
+
+      $('prefs').addEventListener('submit', async (e) => {
+        e.preventDefault()
+        const f = new FormData(e.currentTarget)
+        const preferences = Object.fromEntries(PREF_GROUPS.map(([k]) => [k, f.getAll(k)]))
+        const btn = $('prefsBtn')
+        btn.disabled = true
+        btn.textContent = 'Saving preferences...'
+        try {
+          await send('preferences', { userId: session.userId, token: session.token, preferences })
+          saved.prefs = true
+          nextStep()
+        } catch {
+          status.textContent =
+            'Your waitlist registration is saved. We could not save these preferences; please retry or skip for now.'
+        } finally {
+          btn.disabled = false
+          btn.textContent = 'Save job preferences'
+        }
+      })
+
+      $('product').addEventListener('submit', async (e) => {
+        e.preventDefault()
+        const f = new FormData(e.currentTarget)
+        const product = {
+          productName: String(f.get('productName') || '').trim(),
+          productWebsite: String(f.get('productWebsite') || '').trim(),
+        }
+        if (!product.productName && !product.productWebsite) return nextStep() // nothing entered = same as skip
+        const btn = $('productBtn')
+        btn.disabled = true
+        btn.textContent = 'Saving product details...'
+        try {
+          await send('product', { userId: session.userId, token: session.token, ...product })
+          saved.product = true
+          nextStep()
+        } catch {
+          status.textContent =
+            'Your waitlist registration is saved. We could not save your product details; please retry or skip for now.'
+        } finally {
+          btn.disabled = false
+          btn.textContent = 'Save product details'
+        }
+      })
+
+      $('skip').addEventListener('click', nextStep)
+      $('skipProduct').addEventListener('click', nextStep)
+    </script>
+  </body>
+</html>
